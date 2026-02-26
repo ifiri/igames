@@ -1,0 +1,42 @@
+export const LevelConfig = [
+  {
+    id: 'easy',
+    src: '/img/tower/green.svg',
+    title: 'tower.complexitySelector.easy',
+    monsterAnimationName: 'purple',
+    min: 3,
+    max: 4,
+  },
+  {
+    id: 'normal',
+    src: '/img/tower/orange.svg',
+    title: 'tower.complexitySelector.normal',
+    monsterAnimationName: 'purple',
+    min: 2,
+    max: 3,
+  },
+  {
+    id: 'medium',
+    src: '/img/tower/pink.svg',
+    title: 'tower.complexitySelector.medium',
+    monsterAnimationName: 'purple',
+    min: 1,
+    max: 2,
+  },
+  {
+    id: 'hard',
+    src: '/img/tower/purple.svg',
+    title: 'tower.complexitySelector.hard',
+    monsterAnimationName: 'purple',
+    min: 1,
+    max: 3,
+  },
+  {
+    id: 'hardcore',
+    src: '/img/tower/blue.svg',
+    title: 'tower.complexitySelector.hardcore',
+    monsterAnimationName: 'purple',
+    min: 1,
+    max: 4,
+  },
+]
